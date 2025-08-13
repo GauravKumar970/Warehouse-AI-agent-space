@@ -1,0 +1,17 @@
+SKU,Description,Demand_Category,Current_Location,Storage_Zone
+SKU001,Laptop Charger,A,Shelf_A1,A_Zone
+SKU002,USB-C Cable,A,Shelf_A2,A_Zone
+SKU003,Wireless Mouse,B,Shelf_B1,B_Zone
+SKU004,Bluetooth Keyboard,B,Shelf_B2,B_Zone
+SKU005,Monitor Stand,C,Shelf_C1,C_Zone
+SKU006,Webcam,B,Shelf_A3,A_Zone
+SKU007,HDMI Cable,A,Shelf_B3,B_Zone
+SKU008,Mouse Pad,C,Shelf_C2,C_Zone
+SKU009,Laptop Stand,B,Shelf_A4,A_Zone
+SKU010,Ethernet Cable,A,Shelf_B4,B_Zone
+SKU011,Monitor,B,Shelf_A5,A_Zone
+SKU012,Keyboard,A,Shelf_B5,B_Zone
+SKU013,Headphones,B,Shelf_C3,C_Zone
+SKU014,Speaker,C,Shelf_A6,A_Zone
+SKU015,Microphone,C,Shelf_B6,B_Zone
+SKU016,Desk Lamp,C,Shelf_C4,C_Zone
